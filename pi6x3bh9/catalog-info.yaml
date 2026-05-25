@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: pi6x3bh9
+  description: testing EE environment [SCM] pi6x3bh9
+  tags:
+    - execution-environment
+    - scm
+    - pi6x3bh9
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/managed-by-location: github.com?repo=pi6x3bh9&owner=test-rhaap-portal
+    ansible.io/scm-provider: github
+    backstage.io/source-template: template:default/ansible-execution-environment-builder-start-from-scratch
+spec:
+  type: execution-environment
+  owner: user:default/admin
+  lifecycle: production
